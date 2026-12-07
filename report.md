@@ -4,7 +4,7 @@
 **Address (approx.):** On NH69 near Hirebidanur, ~4 km SE of Gauribidanur town, Gauribidanur taluk, Chikkaballapur district, Karnataka 561208  
 **Study radius:** 20.0 km  
 **Data source:** web research (places located via web search) · road distances & times routed: OSRM road network (computed 7 Dec 2026) · Google Maps drive times with traffic (Mon 7 Dec 2026, ~1:15 PM IST)  
-**Generated:** 2026-12-07 07:55 UTC
+**Generated:** 2026-12-07 08:08 UTC
 
 > Drive times are Google Maps drive times with traffic (Mon 7 Dec 2026, ~1:15 PM IST). "Empty roads" is the OSRM free-flow time. Weekday rush hours into Bengaluru can be longer.
 
@@ -127,15 +127,21 @@ _None found within the radius._
 
 ## 3. Comparable supply — managed farmland, plotted developments & apartments
 
-19 projects within 20.0 km (12 managed farmland / farm-plot, 7 plotted, 0 apartments). Prices are as advertised at the time of research — verify before quoting.
+25 projects within 20.0 km (12 managed farmland / farm-plot, 13 plotted, 0 apartments). Prices are as advertised at the time of research — verify before quoting.
 
 | Project | Type | Developer | Distance | Drive | Size / units | Advertised price | Approval / title | Status | Source |
 |---|---|---|---:|---:|---|---|---|---|---|
 | Inpride Nature Song | managed farm plots | Inpride | 2.4 km | 6.1 km · 5 min | 18 acres · 106 plots (6,000–12,000 sq ft) | ₹599/sq ft | – | selling | [link](https://homepursue.com/inpride-nature-song/) |
 | AMR Farmland | farmland project (Google Maps listing) | – | 2.9 km | 4.1 km · 4 min | – | – | – | listed on Google Maps; details not published | Google Maps |
+| JP Plots | plotted development | – | 3.8 km | 5.8 km · 4 min | – | – | – | listed on Google Maps; details not published | Google Maps |
 | Nagaraj Srigandha Estate | farmland project (Google Maps listing) | – | 5.1 km | 9.2 km · 11 min | – | – | – | listed on Google Maps; details not published | Google Maps |
+| AP Enclave Layout | plotted development | – | 5.2 km | 6.8 km · 6 min | – | – | – | listed on Google Maps; details not published | Google Maps |
+| Redefine Enclave | plotted development | – | 5.7 km | 6.2 km · 6 min | – | – | – | listed on Google Maps; details not published | Google Maps |
+| N.R. Layout | plotted development | – | 6.0 km | 7.6 km · 7 min | – | – | – | listed on Google Maps; details not published | Google Maps |
 | S R Vaksana | farmland project (Google Maps listing) | – | 6.1 km | 13.9 km · 15 min | – | – | – | listed on Google Maps; details not published | Google Maps |
-| VM Innovative Township | plotted development | VM | 6.6 km | 7.2 km · 8 min | – | ₹18.6–38.4 L per plot | – | selling | [link](https://housing.com/in/buy/bangalore/property-in-gowribidnur) |
+| Silver Leaf Layout | plotted development | – | 6.1 km | 6.7 km · 7 min | – | – | – | housing development (Google Maps); next to Oak Vista on Sai Baba Temple Rd | Google Maps |
+| VM Innovative Township | plotted development | VM | 6.6 km | 7.2 km · 8 min | – | ₹18.6–38.4 L per plot | – | selling; adjoins Oak Vista (~250 m east) | [link](https://housing.com/in/buy/bangalore/property-in-gowribidnur) |
+| HiLiving Oak Vista | plotted development (villa plots) | HiLiving Estates | 6.8 km | 12.0 km · 15 min | 15 acres · 235 plots (1,200 / 1,500 / 2,400 sq ft) | from ₹23 L (~₹1,900/sq ft); listings ₹21–42.25 L | K-RERA registered (as advertised — verify number) | new launch; clubhouse + 2-acre wellness zone | [link](https://www.oakvista.in/) |
 | Prashantha Vana | farmland project (Google Maps listing) | – | 6.9 km | 10.6 km · 9 min | – | – | – | listed on Google Maps; details not published | Google Maps |
 | High Lake Farms | farmland project (Google Maps listing) | – | 7.0 km | 13.8 km · 10 min | – | – | – | listed on Google Maps; details not published | Google Maps |
 | Avillion Farms | farmland project (Google Maps listing) | – | 7.1 km | 9.4 km · 9 min | – | – | – | listed on Google Maps; details not published | Google Maps |
