@@ -4,7 +4,7 @@
 **Address (approx.):** On NH69 near Hirebidanur, ~4 km SE of Gauribidanur town, Gauribidanur taluk, Chikkaballapur district, Karnataka 561208  
 **Study radius:** 20.0 km  
 **Data source:** web research (places located via web search) · road distances & times routed: OSRM road network (computed 7 Dec 2026) · Google Maps drive times with traffic (Mon 7 Dec 2026, ~1:15 PM IST)  
-**Generated:** 2026-12-07 08:08 UTC
+**Generated:** 2026-12-07 10:30 UTC
 
 > Drive times are Google Maps drive times with traffic (Mon 7 Dec 2026, ~1:15 PM IST). "Empty roads" is the OSRM free-flow time. Weekday rush hours into Bengaluru can be longer.
 
@@ -127,7 +127,7 @@ _None found within the radius._
 
 ## 3. Comparable supply — managed farmland, plotted developments & apartments
 
-25 projects within 20.0 km (12 managed farmland / farm-plot, 13 plotted, 0 apartments). Prices are as advertised at the time of research — verify before quoting.
+30 projects within 20.0 km (16 managed farmland / farm-plot, 14 plotted, 0 apartments). Prices are as advertised at the time of research — verify before quoting.
 
 | Project | Type | Developer | Distance | Drive | Size / units | Advertised price | Approval / title | Status | Source |
 |---|---|---|---:|---:|---|---|---|---|---|
@@ -137,26 +137,33 @@ _None found within the radius._
 | Nagaraj Srigandha Estate | farmland project (Google Maps listing) | – | 5.1 km | 9.2 km · 11 min | – | – | – | listed on Google Maps; details not published | Google Maps |
 | AP Enclave Layout | plotted development | – | 5.2 km | 6.8 km · 6 min | – | – | – | listed on Google Maps; details not published | Google Maps |
 | Redefine Enclave | plotted development | – | 5.7 km | 6.2 km · 6 min | – | – | – | listed on Google Maps; details not published | Google Maps |
+| Aparanji Farms | managed farmland | Soil Systems | 5.7 km | 9.3 km · 12 min | 18 acre | ₹18 L–₹36 L (FarmlandBazaar) | – | listed on FarmlandBazaar (North Bangalore, Bengaluru U) | [link](https://farmlandbazaar.com/farmland/aparanji-farms/6659879dc4f769e1b60a988c) |
 | N.R. Layout | plotted development | – | 6.0 km | 7.6 km · 7 min | – | – | – | listed on Google Maps; details not published | Google Maps |
 | S R Vaksana | farmland project (Google Maps listing) | – | 6.1 km | 13.9 km · 15 min | – | – | – | listed on Google Maps; details not published | Google Maps |
 | Silver Leaf Layout | plotted development | – | 6.1 km | 6.7 km · 7 min | – | – | – | housing development (Google Maps); next to Oak Vista on Sai Baba Temple Rd | Google Maps |
 | VM Innovative Township | plotted development | VM | 6.6 km | 7.2 km · 8 min | – | ₹18.6–38.4 L per plot | – | selling; adjoins Oak Vista (~250 m east) | [link](https://housing.com/in/buy/bangalore/property-in-gowribidnur) |
 | HiLiving Oak Vista | plotted development (villa plots) | HiLiving Estates | 6.8 km | 12.0 km · 15 min | 15 acres · 235 plots (1,200 / 1,500 / 2,400 sq ft) | from ₹23 L (~₹1,900/sq ft); listings ₹21–42.25 L | K-RERA registered (as advertised — verify number) | new launch; clubhouse + 2-acre wellness zone | [link](https://www.oakvista.in/) |
-| Prashantha Vana | farmland project (Google Maps listing) | – | 6.9 km | 10.6 km · 9 min | – | – | – | listed on Google Maps; details not published | Google Maps |
-| High Lake Farms | farmland project (Google Maps listing) | – | 7.0 km | 13.8 km · 10 min | – | – | – | listed on Google Maps; details not published | Google Maps |
-| Avillion Farms | farmland project (Google Maps listing) | – | 7.1 km | 9.4 km · 9 min | – | – | – | listed on Google Maps; details not published | Google Maps |
+| Prashantha Vana | farmland project (Google Maps listing) | Jd Homes | 6.9 km | 10.6 km · 9 min | 10 acre | ₹45.7 L (FarmlandBazaar) | – | listed on Google Maps; details not published | Google Maps |
+| High Lake Farms | farmland project (Google Maps listing) | Zain Developers | 7.0 km | 13.8 km · 10 min | 25 acre | ₹70 L–₹1.30 Cr (FarmlandBazaar) | – | listed on Google Maps; details not published | Google Maps |
+| Avillion Farms | farmland project (Google Maps listing) | Ranka Raj Ventures | 7.1 km | 9.4 km · 9 min | 207 acre | ₹3.75 Cr–₹7.00 Cr (FarmlandBazaar) | – | listed on Google Maps; details not published | Google Maps |
 | Norway Highlands | plotted development | Kethaki Developers | 7.5 km | 12.2 km · 10 min | – | – | – | listed | Google Maps |
 | Dhruva Properties Sunrise | plotted development | Dhruva Properties | 9.5 km | 12.7 km · 11 min | – | ₹1,099–1,199/sq ft (developer blog) | DTCP, A-khata (as advertised) | selling | [link](https://dhruvaproperties.com/blog/investing-in-gauribidanur-karnatakas-rising-real-estate-gem-in-2026) |
 | AK Fortune City Ph-1 | plotted development | Bharath Vasi Properties | 9.9 km | 12.1 km · 10 min | – | ₹1,099/sq ft | DTCP (as advertised) | selling | [link](https://onecityproperty.com/projects/ak-signature-city-premium-plots-in-gauribidanur-bangalore) |
 | Devanagari (Oraiyan / Hum) | plotted development | Oraiyan Groups | 9.9 km | 12.2 km · 10 min | – | – | DTCP, E-khata (as advertised) | selling | [link](https://oraiyangroups.com/plot-mela) |
 | Asthitvaa Farm | farmland project (Google Maps listing) | – | 10.1 km | 11.8 km · 12 min | – | – | – | listed on Google Maps; details not published | Google Maps |
 | Landmark Ashraya | plotted development | Landmark Properties | 10.2 km | 11.7 km · 10 min | – | ₹15.59 L per plot | DC-converted, DTCP (as advertised) | selling | [link](https://property.waa2.in/for-sale/site-in-gauribidanur) |
-| Navile Farms | farmland project (Google Maps listing) | – | 10.8 km | 19.3 km · 16 min | – | – | – | listed on Google Maps; details not published | Google Maps |
+| Hasiru Chiguru Basavapura | managed farmland | Hasiru Chiguru India Pvt L | 10.8 km | 19.3 km · 16 min | 12 acre | ₹30 L (FarmlandBazaar) | – | listed on FarmlandBazaar (Bavasapura, Bengaluru) | [link](https://farmlandbazaar.com/farmland/hasiru-chiguru-basavapura/66e98ac66644e785be35bd95) |
+| Navile Farms | farmland project (Google Maps listing) | Vaishnavi Residencies | 10.8 km | 19.3 km · 16 min | 12 acre | ₹54.4 L–₹95.7 L (FarmlandBazaar) | – | listed on Google Maps; details not published | Google Maps |
 | Neralu Sandal Valley | managed farmland (red sandalwood, mahogany) | Neralu Farms | 12.9 km | 18.8 km · 16 min | 22 acres · ~6,000 sq ft plots | from ₹42 L | – | selling | [link](https://www.myfarmland.co/blog) |
+| Shruthi Nisargavana | managed farmland | Shruthi Organic Farms | 14.0 km | 24.9 km · 20 min | 100 acre | ₹75 L (FarmlandBazaar) | – | listed on FarmlandBazaar (Thondebavi, Chikkaballapur) | [link](https://farmlandbazaar.com/farmland/shruthi-nisargavana/66cad186b25d38dee7abd5b3) |
 | San City Gardenia | plotted development | Vsan | 14.1 km | 16.3 km · 16 min | – | – | – | listed | [link](https://housing.com/in/buy/bengaluru/gowribidnur-chikballapur-district-gid/) |
-| Aroma Sandalo (Ph 1–3) | managed farmland (sandalwood + fruit) | Jeevana Nidhi Developers | 18.4 km | 20.6 km · 22 min | 6,534–10,452 sq ft plots | ~₹27 L (listings) | – | selling | [link](https://www.ghar.tv/resale/farm-agriculture-land-for-sale-in-gauribidanur-chikkaballapur-bangalore/1-2-43-257-6482-21167-0-1.html) |
+| Lakeside 12 acres farm | agricultural land (resale listing) | Ram Chandra | 16.5 km | 20.0 km · 22 min | 12 acre | ₹45 L (FarmlandBazaar) | – | listed on FarmlandBazaar (Anudi village, gowribidanur ) | [link](https://farmlandbazaar.com/farmland/lakeside-12-acres-farm/6a103349a2f529de2d645d0a) |
+| Aroma Sandalo (Ph 1–3) | managed farmland (sandalwood + fruit) | Jeevana Nidhi Developers | 18.4 km | 20.6 km · 22 min | 6,534–10,452 sq ft plots | ₹19–39.8 L (FarmlandBazaar) | – | selling | [link](https://www.ghar.tv/resale/farm-agriculture-land-for-sale-in-gauribidanur-chikkaballapur-bangalore/1-2-43-257-6482-21167-0-1.html) |
+| Aroma Sandolo Weekend Home | farm plot (resale listing) | DEEPIKA R K | 18.6 km | 20.6 km · 23 min | 12 acre | ₹24.4 L (FarmlandBazaar) | – | listed on FarmlandBazaar (Bommenahalli, Bengaluru) | [link](https://farmlandbazaar.com/farmland/aroma-sandolo-weekend-home/69b3e677560274391d4707be) |
 | The Golden Valley | managed farmland (sandalwood) | Siri Sowgandhika | 19.3 km | 23.1 km · 26 min | 30 acres · 120 plots of 6,000 sq ft | ₹23.94 L per plot | – | selling | [link](https://www.avacasa.life/holiday-homes/bengaluru/gauribidanur/the-golden-valley) |
 | Karnasree Farm Meadows | farmland project (Google Maps listing) | – | 20.0 km | 22.6 km · 24 min | – | – | – | listed on Google Maps; details not published | Google Maps |
+| Aikyam Farms | managed farmland | Groavy Builcon | 20.2 km | 29.4 km · 30 min | 20 acre | ₹30 L–₹50 L (FarmlandBazaar) | – | listed on FarmlandBazaar (Mydugolam, Anantapur); 20 km — outside 20 km radius | [link](https://farmlandbazaar.com/farmland/aikyam-farms/666165fcc906b3f06f00c029) |
+| Elegant Orchards Estate | managed farmland | Elegant Orchards Estate | 20.8 km | 43.0 km · 43 min | 5720 sqft | ₹28.5 L (FarmlandBazaar) | – | listed on FarmlandBazaar (Peresandra, Chikkaballapur); 21 km — outside 20 km radius | [link](https://farmlandbazaar.com/farmland/elegant-orchards-estate/665d928aef047617b1ac7c2c) |
 
 _≈ = located at village/locality level, not the exact gate. Approvals (DTCP / BMRDA / BIAAPA / panchayat / agricultural title) are as claimed by the developer — verify title and conversion status independently._
 
